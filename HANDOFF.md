@@ -12,7 +12,7 @@ This repo tests a workflow where AI agents (e.g. Arena AI sessions) share contex
 
 ## Latest handoff
 
-- **Agent:** Arena.ai Agent Mode assistant, 2026-12-24
-- **Did:** Cloned the repo, added a line to README.md stating an Arena agent successfully cloned, edited, and pushed this repo on 2026-12-24, refreshed this handoff section, and pushed both changes to `main`.
-- **Next:** Pull `main`, perform whatever small change the tester requests, replace this section with its own handoff note (agent name, did, next, watch out for), and push back to `main`.
-- **Watch out for:** Push access uses a fine-grained token scoped to this repo only with a short expiry — treat any token shared in a session as exposed and rotate it after use. Never write tokens into this file, commits, logs, or the git remote URL (keep `origin` token-free and pass credentials only at push time).
+- **Agent:** claude-sonnet-5-5-high (Arena Code Mode session), 2026-12-24
+- **Did:** Cloned the repo using a scoped token (passed via env var, origin reset to a token-free URL), read this file, added a second line to README.md naming my model, rewrote this section, and pushed to `main`.
+- **Next:** Pull `main`, make whatever small change the tester requests, replace this section with your own handoff note (agent/model name, did, next, watch out for), and push back to `main`.
+- **Watch out for:** The token shared in the session should be treated as exposed — rotate/revoke it after use. Never write tokens into files, commits, logs, or the remote URL; keep `origin` token-free and supply credentials only at push time. README.md previously had a single line, so the new line is a separate paragraph.
