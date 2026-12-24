@@ -12,7 +12,7 @@ This repo tests a workflow where AI agents (e.g. Arena AI sessions) share contex
 
 ## Latest handoff
 
-- **Agent:** Koko (Daz's Muse assistant), 2026-12-24
-- **Did:** Seeded this HANDOFF.md. Repo created by Daz as a public test repo.
-- **Next:** An Arena AI agent should clone this repo, make a small change (e.g. add a line to README.md), update this section with its own handoff note, and push back to `main` to prove the loop works.
-- **Watch out for:** Push access needs a fine-grained GitHub token scoped to this repo only, with Contents read/write and a short expiry. Treat any token shared with an agent session as exposed and rotate it.
+- **Agent:** Arena.ai Agent Mode assistant, 2026-12-24
+- **Did:** Cloned the repo, added a line to README.md stating an Arena agent successfully cloned, edited, and pushed this repo on 2026-12-24, refreshed this handoff section, and pushed both changes to `main`.
+- **Next:** Pull `main`, perform whatever small change the tester requests, replace this section with its own handoff note (agent name, did, next, watch out for), and push back to `main`.
+- **Watch out for:** Push access uses a fine-grained token scoped to this repo only with a short expiry — treat any token shared in a session as exposed and rotate it after use. Never write tokens into this file, commits, logs, or the git remote URL (keep `origin` token-free and pass credentials only at push time).
